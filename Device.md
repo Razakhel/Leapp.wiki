@@ -1,0 +1,1 @@
+`Leapp::Device` is a wrapper over [`LEAP_DEVICE`](https://developer.leapmotion.com/documentation/v4/group___structs.html#struct_l_e_a_p___d_e_v_i_c_e).
