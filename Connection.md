@@ -4,4 +4,4 @@ This is the first and main object that must be created: it handles the connectio
 
 To be created, a connection doesn't actually need to have a Leap Motion detected: it will automatically be linked when plugged in and after polling the connection.
 
-To check that it is currently on an tracking, check that the `Leapp::EventData::type` field, recovered by calling `Leapp::Connection::poll()`, is equal to `Leapp::EventType::TRACKING`. If it is, congratulations: you're good to go!
+To check that it is currently on and tracking, check that the `Leapp::EventData::type` field, recovered by calling `Leapp::Connection::poll()`, is equal to `Leapp::EventType::TRACKING`. If it is, congratulations: you're good to go!
